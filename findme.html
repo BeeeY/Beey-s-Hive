@@ -17,39 +17,51 @@
 
          .row-left {
          position: absolute;
-         top: 0;
-         bottom: 0;
+         top: 40px;
+         bottom: 60px;
          left: 7%;
-         display: table-column;
-         justify-content: space-between; 
+         background-image: url("Assets/FlowerChain2.png");
+         background-repeat: repeat-y;
+         background-size: 100% auto; 
+         image-rendering: pixelated;
          pointer-events: none;
+         width: 10vw;
+         background-repeat: no-repeat space;
           }
 
          .row-right {
          position: absolute;
-         top: 0;
-         bottom: 0;
+         top: 40px;
+         bottom: 60px;
          right: 7%;
-         display: table-column;
-         justify-content: space-between;  
+         background-image: url("Assets/FlowerChain2.png");
+         background-repeat: repeat-y;
+         background-size: 100% auto; 
+         image-rendering: pixelated;
          pointer-events: none;
+         width: 10vw;
+         background-repeat: no-repeat space;
           }
 
           .row-left img {
          width: 100px;
          margin: 0;  
-         margin-top: 40%;
          }
           .row-right img {
          width: 100px;
          margin: 0;    
-         margin-top: 40%;
           }
 
+         .rainbow {
+          background: linear-gradient(90deg, red, orange, yellow, green, blue, purple);
+          -webkit-background-clip: text;
+          color: transparent;
+          -webkit-text-fill-color: transparent;
+         }
     </style>
 
     <title>Beey's Hive</title>
-    
+
 </head>
 
 <body>
@@ -61,19 +73,9 @@
   <li><a href="randomcrap.html">Random Crap</a></li>
   </ul>
 
-  <div class="row-left">
-  <img src="Assets/Flower1.png">
-  <img src="Assets/Flower4.png">
-  <img src="Assets/Flower1.png">
-  <img src="Assets/Flower4.png">
-  </div>
-
-  <div class="row-right">
-  <img src="Assets/Flower1.png">
-  <img src="Assets/Flower4.png">
-  <img src="Assets/Flower1.png">
-  <img src="Assets/Flower4.png">
-  </div>
+  <div class="row-left"></div>
+  
+  <div class="row-right"></div>
 
  <h1>Find Me</h1>
  <h3>Links to everything!</h3>
