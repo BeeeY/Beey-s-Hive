@@ -21,20 +21,16 @@
          bottom: 0;
          left: 7%;
          background-image: url("Assets/FlowerChain2.png");
-         background-repeat: repeat-y; 
-         background-size: 100% auto;
+         background-repeat: repeat-y;
+         background-size: 100% auto; 
          image-rendering: pixelated;
          pointer-events: none;
-         height: 
+         width: 10vw;
          background-repeat: no-repeat space;
-         padding: 30px 0;
-         background-clip: content-box; 
-         background-origin: content-box;
-         height: round(down, 100vh - 60px, 100vw);
           }
 
          .row-right {
-         position: absolute;
+         position: relative;
          top: 0;
          bottom: 0;
          right: 7%;
@@ -50,14 +46,23 @@
           .row-left img {
          width: 100px;
          margin: 0;  
-         margin-top: 40%;
          }
           .row-right img {
          width: 100px;
          margin: 0;    
-         margin-top: 40%;
           }
+        
+         .flowerpadding {
+         padding-top: 30px;
+         padding-bottom: 30px;
+         }
 
+         .rainbow {
+          background: linear-gradient(90deg, red, orange, yellow, green, blue, purple);
+          -webkit-background-clip: text;
+          color: transparent;
+          -webkit-text-fill-color: transparent;
+         }
     </style>
 
     <title>Beey's Hive</title>
@@ -73,12 +78,16 @@
   <li><a href="randomcrap.html">Random Crap</a></li>
   </ul>
 
+  <div class = "flowerpadding">
   <div class="row-left"></div>
+  </div>
 
+  <div class = "flowerpadding">
   <div class="row-right"></div>
+  </div>
 
- <img src = "Assets/Banner.png">
-  <h3>A website all about me, a Beey!</h3>
+ <img src = "Assets/Banner.png" style="width: 60vw; height: auto; margin-top: 60px;">
+ <p class="rainbow">A website all about me, a Beey!</p>
 
   <h2> Random Stuff About Me </h2>
   <p>I'm just a Beey. :3 I mainly work on gamedev projects, but I occasionally work with hardware. My favorite part is pixel art. Some other stuff I do in my free time is pottery, scioly, crochet, & a little printmaking. I live near the big bean. My social security number is 357-02-6282. I have 2 cats.</p>
