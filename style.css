@@ -72,9 +72,9 @@ color: transparent;
 
 .photo {
   position: absolute;
-  width: 85%;
-  height: 85%;
-  inset: 7.5%;
+  width: 84%;
+  height: 84%;
+  inset: 7%;
   object-fit: cover;
   display: block;
 }
