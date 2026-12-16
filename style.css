@@ -54,25 +54,36 @@ color: transparent;
 -webkit-text-fill-color: transparent;
 }
 
-.photo-framed-white, .photo-framed-pink {
-  box-sizing: border-box;
+.framed-20 {
+  position: relative;
+  aspect-ratio: 1;
   margin: auto;
-  image-rendering: pixelated;
-  border: 15px solid transparent;
-  display: block;
-  width: fit-content;
+  width: 20vw;
+  height: auto;
 }
 
-.photo-framed-pink {
-  border-image: url("Assets/Frame2.png") 10 stretch;
-}
-.photo-framed-white{
- border-image: url("Assets/Frame1.png") 10 stretch;
+.framed-30 {
+  position: relative;
+  aspect-ratio: 1;
+  margin: auto;
+  width: 30vw;
+  height: auto;
 }
 
-.photo-framed-pink img, .photo-framed-white img {
-  width: 100%;
-  height: 100%;
+.photo {
+  position: absolute;
+  width: 85%;
+  height: 85%;
+  inset: 7.5%;
   object-fit: cover;
   display: block;
-} 
+}
+
+.frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  pointer-events: none;
+}
